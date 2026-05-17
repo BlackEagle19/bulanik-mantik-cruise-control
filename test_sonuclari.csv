@@ -1,0 +1,7 @@
+﻿Senaryo,Hata,Değişim,Eğim %,Yol,Kontrol,Eylem,Açıklama,Beklenen,Eşleşti?,Aktif kural
+İdeal seyir,0.0,0.0,0.0,0.0,-0.0,NÖTR,Hız hedeftedir — pedallara müdahale yok.,NÖTR,BAŞARILI,1
+Yokuş başı,6.0,-2.0,10.0,1.0,56.87,TAM GAZ,Gaz pedalına %57 bas — tam hızlanma.,TAM GAZ,BAŞARILI,3
+Yokuş aşağı kayış,-15.0,3.0,-10.0,1.0,-72.42,SERT FREN,Fren pedalına %72 bas — acil yavaşlama.,SERT FREN,BAŞARILI,2
+Acil yavaşlama (kuru yol),-25.0,3.0,0.0,1.0,-76.67,SERT FREN,Fren pedalına %77 bas — acil yavaşlama.,SERT FREN,BAŞARILI,1
+Buzlu yolda acil yavaşlama,-25.0,3.0,0.0,9.0,-30.0,HAFİF FREN,Fren pedalına %30 bas — kontrollü yavaşlama.,HAFİF FREN,BAŞARILI,2
+Otoyola çıktım (hız limiti arttı),20.0,0.0,0.0,0.0,74.67,TAM GAZ,Gaz pedalına %75 bas — tam hızlanma.,TAM GAZ,BAŞARILI,1
